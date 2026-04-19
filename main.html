@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>49. Product Card</title>
+  <style>
+    body { font-family: Arial; background: #f4f4f4; padding: 40px; }
+    .product { max-width: 350px; margin: auto; background: white; border-radius: 15px; overflow: hidden; box-shadow: 0 10px 25px rgba(0,0,0,0.1); }
+    .product img { width: 100%; height: 280px; object-fit: cover; }
+    .details { padding: 20px; text-align: center; }
+    .price { font-size: 28px; color: #e74c3c; font-weight: bold; }
+    button { width: 100%; padding: 15px; background: #27ae60; color: white; border: none; border-radius: 8px; font-size: 18px; cursor: pointer; margin-top: 15px; }
+  </style>
+</head>
+<body>
+  <div class="product">
+    <img src="https://picsum.photos/id/201/600/400" alt="product">
+    <div class="details">
+      <h2>Smartfon Xiaomi 14</h2>
+      <p class="price">8 499 000 so‘m</p>
+      <p>Yangi model • 256GB • 120Hz ekran</p>
+      <button onclick="addToCart()">Savatga qo‘shish</button>
+    </div>
+  </div>
+
+  <script>
+    function addToCart() {
+      alert("Mahsulot savatga qo‘shildi! 🛒");
+    }
+  </script>
+</body>
+</html>
